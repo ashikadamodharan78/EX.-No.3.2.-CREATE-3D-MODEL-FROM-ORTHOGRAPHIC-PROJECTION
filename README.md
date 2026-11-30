@@ -10,38 +10,29 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+<img width="300" height="200" alt="Screenshot 2026-11-30 185015" src="https://github.com/user-attachments/assets/63ec604f-a090-4ed7-94bd-750faf59dc7d" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+<img width="300" height="200" alt="Screenshot 2026-11-30 185040" src="https://github.com/user-attachments/assets/378a061b-c2cc-4cb7-8205-a8f1e28377d9" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="300" height="200" alt="Screenshot 2026-11-30 185101" src="https://github.com/user-attachments/assets/41cc31bb-def1-4061-af8f-51bb142f7581" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+<img width="300" height="200" alt="Screenshot 2026-11-30 185120" src="https://github.com/user-attachments/assets/195decac-157c-4a27-abe8-6f804e5a6313" />                                                                                                                                                                                                                               1.Select the YZ plane and start a sketch.                                                                                                                                                   2.Draw a circle of 220mm diameter.                                                                                                                                                          3.Draw a rectangular opening inside the circle using the Line tool.                                                                                                                         
+4.Apply the required dimensions and constraints and use                                                                                                                                     
+5.Finish the sketch and use Extrude                                                                                                                                                         
+6.Select the bottom face and sketch a small circle of 20 mm diameter at the centre.                                                                                                         
+7.Use Extrude Cut to create the hole.                                                                                                                                                       
+8.Sketch two rounded rectangular mounting plates on both sides of the curved base.                                                                                                          
+9.Create circular holes in both mounting plates using the Extrude
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+
+<img width="300" height="200" alt="Screenshot 2026-11-30 184953" src="https://github.com/user-attachments/assets/ae1de9a7-d9d8-4bbd-83a8-91878717b4c5" />
+
 
 ## OUTPUT:
+
+<img width="300" height="200" alt="Screenshot 2026-11-30 185148" src="https://github.com/user-attachments/assets/e3fa429b-f6a0-46af-a3f4-ae3a74c7510f" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
