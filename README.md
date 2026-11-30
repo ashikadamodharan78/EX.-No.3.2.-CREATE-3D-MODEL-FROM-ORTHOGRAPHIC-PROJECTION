@@ -16,15 +16,14 @@ To create a 3D model from given orthographic projection.
 
 <img width="300" height="200" alt="Screenshot 2026-11-30 185101" src="https://github.com/user-attachments/assets/41cc31bb-def1-4061-af8f-51bb142f7581" />
 
-<img width="300" height="200" alt="Screenshot 2026-11-30 185120" src="https://github.com/user-attachments/assets/195decac-157c-4a27-abe8-6f804e5a6313" />                                                                                                                                                                                                                                                                                                                                                                                                                           1.Select the YZ plane and start a sketch.                                                                                                                                                   2.Draw a circle of 220 mm diameter .
-3.Draw a rectangular opening inside the circle using the Line tool.                                                                                                                   
-4.Apply the required dimensions and constraints and use                                                                                                                                     
-5.Finish the sketch and use Extrude                                                                                                                                                         
-6.Select the bottom face and sketch a small circle of 20 mm diameter at the centre.                                                                                                         
-7.Use Extrude Cut to create the hole.                                                                                                                                                       
-8.Sketch two rounded rectangular mounting plates on both sides of the curved base.                                                                                                          
-9.Create circular holes in both mounting plates using the Extrude
-
+<img width="300" height="200" alt="Screenshot 2026-11-30 185120" src="https://github.com/user-attachments/assets/195decac-157c-4a27-abe8-6f804e5a6313" />                                  Select the YZ plane and start a sketch.                                                                                                                                                    Draw a circle of 220 mm diameter .
+Draw a rectangular opening inside the circle using the Line tool.
+Apply the required dimensions and constraints and use
+Finish the sketch and use Extrude
+Select the bottom face and sketch a small circle of 20 mm diameter at the centre.
+Use Extrude Cut to create the hole.
+Sketch two rounded rectangular mounting plates on both sides of the curved base.
+Create circular holes in both mounting plates using the Extrude                                                                                                                                                                                                                                                                                                                                                                                                                          
 
 ## INPUT:
 
